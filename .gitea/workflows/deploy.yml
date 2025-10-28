@@ -1,0 +1,27 @@
+name: Build and deploy mkdocs website to Homeserver
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-deploy:
+    runs-on: homeserver-mk-runner
+
+    steps:
+    - name: Checkout repo
+      uses: actions/checkout@v3
+
+    - name: Verify mkdocs installation
+      run: mkdocs --version
+
+    - name: Build mkdocs application 
+      run: mkdocs build
+
+    - name: Deploy to public folder
+      run: mv ./site/* public/
+
+    - name: Check site contents
+      run: ls public
+
