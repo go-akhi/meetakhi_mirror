@@ -20,8 +20,8 @@ jobs:
       run: mkdocs build
 
     - name: Deploy to public folder
-      run: mv ./site/* public/
+      run: mv ./site/* /public/
 
     - name: Check site contents
-      run: ls public
+      run: ls /public
 
