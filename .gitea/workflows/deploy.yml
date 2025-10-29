@@ -19,6 +19,9 @@ jobs:
     - name: Build mkdocs application 
       run: mkdocs build
 
+    - name: Clear public folder
+      run: rm -rf /public/*
+      
     - name: Deploy to public folder
       run: mv ./site/* /public/
 
