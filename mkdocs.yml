@@ -1,7 +1,7 @@
 site_name: Meet akhi
 site_description: akhi's personal portfolio
 site_author: akhi
-copyright: Meet akhi  © 2025 by akhi is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"> this page </a>.
+copyright: Meet akhi  © 2025 by akhi is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"> this page</a>.
 
 nav:
   - Home: index.md
@@ -13,4 +13,5 @@ nav:
   - Ideologies: ideas/ideas_index.md
   - Dispatches: misc/misc_index.md
 
-theme: simple-blog
+theme: 
+  name: simple-blog
