@@ -10,8 +10,8 @@ summary: "A breakdown of my attempt to embed Gitea seamlessly, why cookie inject
 On my journey to make an open-source affordable vercel-wordpress hybrid aimed at university students, I stumbled into a design choice. I wanted to show the users' code and give them complete control of their git repo, I wanted to embed the gitea instance in the user dashboard with scripted login so the user is logged in to gitea (which I use as the git server) as soon as they log into the app, improving the user experience.   
 
 Having the user log in first into the app and then into gitea again might confuse the non-technical user. They might not even know that they are supposed to use the same login credentials.   
-- Tease the arc: vision → experiments → immovable mountain → pivot.
-Having an embedded 
+
+Having an embedded website with auto login would have been the almost-perfect solution till I got the custom UI in place, that's what agile is all about, after all. But, things don't always go my way and the automated login would not work, so I decided in favour of implementing OAuth2 and make the app even more secure. 
 
 ---
 
