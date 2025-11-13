@@ -18,7 +18,8 @@ Having an embedded website with auto login would have been the almost-perfect so
 ## 🎯 The Vision
 As I have described before, the vision to have a seamless onboarding experience for the users. I have orchestrated the automatic user, team, and repo creation for users on my Gitea platform so users don't have to bring their own repo, that is, kind of, the whole vision for the app, but having the users sign up again on Gitea, or log in every time they open up, will introduce a lot of friction, not desirable. 
 
-But embed did not work out of the box, as we will see, and some of the workarounds did not align with my vision of the platform being open and transparent. 
+<p>But embed did not work out of the box, as we will see, and some of the workarounds did not align with my vision of the platform being open and transparent. </p>
+
 ---
 
 ## 🛠️ The Experiments
