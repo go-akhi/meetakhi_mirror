@@ -30,7 +30,7 @@ So I tried to log the user in automatically, using cookie injection. I would use
 
 ---
 
-## 🧱 The Mountain
+## 🧱 The Mountain  
 This security feature of the browsers to not allow cross domain cookies did not allow me to set up automated login for my users. One workaround would be to host both the Gitea server and the app on the same domain, but that would hurt the branding and the disconnect between the domain name and the server might be OK for sign up but horrible for user retention because of the disconnect between the brand and the domain. Imagine a website that sells pancakes but has a domain name like ```buyonions.com```, the users would for sure believe the website has been hacked and changed, there will be no trust for the website among the users and returning customers, who have to put in the URL manually in their browsers, will notice the difference, first time users who visit the website from a button or a link that does not show the actual address might not. 
 
 And that made me wonder, how do tracking cookies from social media websites work, since they are essentially doing the same thing, loading and placing cookies from a different domain. It is just because the website is actually making the call to those websites to get those cookies. Those cookies survive because the web browser itself makes the request to the SNS servers and fetches the cookies. Since the browser enforces the ```SAMEORIGIN``` policy every time, when requests are made to the SNS servers, the browser attaches the cookies already saved on the device with the requests and the setup works. So when a website shows "n number of your friends also shared this." That part of the website you're on actually comes from the SNS servers and the browser directly asks for it by making a direct request. But in my case, I was trying to fetch the cookies and inject them into my app, which the browser discarded for they were from a different domain. 
@@ -38,10 +38,11 @@ And that made me wonder, how do tracking cookies from social media websites work
 ---
 
 ## 🔍 Cookies vs. Trust
-The SNS cookies are sent out by the servers as cookies and I could not just fetch the website, take out the cookies and inject them into the flask app session since that is not what those cookies are meant for and neither how they were sent to the website. 
+<p>The SNS cookies are sent out by the servers as cookies and I could not just fetch the website, take out the cookies and inject them into the flask app session since that is not what those cookies are meant for and neither how they were sent to the website. </p>  
+
 ---
 
-## 🚪 The Pivot: OAuth
+## 🚪 The Pivot: OAuth  
 The next step to implementing the vision was to set up my flask app as an OAuth provider which the Gitea server would trust and log the user in when they log in to the app and access the Gitea server. This also gives me the options to make authenticated API calls to display the user data in my web app using my own UI (which I will make, in time, the agile way). This also makes the app more secure and I do not have to stick to third party and tracking cookies which has always been a questionable practice from where I am looking. 
 
 ---
