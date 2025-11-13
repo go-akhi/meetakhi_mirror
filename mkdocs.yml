@@ -7,11 +7,10 @@ nav:
   - Home: index.md
   - About: about.md
   - Tech: tech/tech_index.md
-  - Movies: movies/movies_index.md
   - Books: books/books_index.md
   - Projects: projects/projects_index.md
   - Ideologies: ideas/ideas_index.md
-  - Dispatches: misc/misc_index.md
+  - Culture: misc/culture_index.md
 
 theme: 
   name: simple-blog
