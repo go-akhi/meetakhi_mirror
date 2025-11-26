@@ -24,10 +24,10 @@ Technical Architect, Developer, and AI/ML Engineer Intern at a healthcare compan
   Built ML pipelines and helped speed up analysis pipelines with Python.  
 
 - **Site Reliability Engineer / Technical Architect** - dataX Fukuoka(April 2023 - May 2024), Notes (own sole proprietorship, October 2025~)  
-  - Administered Discourse instance with privacy-first governance; designed reproducible workflows.  
-  - Currently designing and building a centralized observability solution for all my AWS instances and my homeserver
-  - Fully automated the whole process where an employee would have to manually check in on the job execution, saving about 80% of time
-  - Designed, built, and implemented an observability solution using the TIG stack
+    - Administered Discourse instance with privacy-first governance; designed reproducible workflows.  
+    - Currently designing and building a centralized observability solution for all my AWS instances and my homeserver
+    - Fully automated the whole process where an employee would have to manually check in on the job execution, saving about 80% of time
+    - Designed, built, and implemented an observability solution using the TIG stack
 
 - **Development** - Notes (October 2025~)
   Python, Flask, modular architecture, OAuth2 provider design
