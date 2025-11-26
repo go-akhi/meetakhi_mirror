@@ -54,5 +54,5 @@ Technical Architect, Developer, and AI/ML Engineer Intern at a healthcare compan
 
 ## Contact
 - Gitea: [akhi](https://tea.meetakhi.cc/akhi)  
-- LinkedIn: [yourprofile](www.linkedin.com/in/palakhileshsingh)  
+- LinkedIn: [yourprofile](https://www.linkedin.com/in/palakhileshsingh)  
 - Email: [Send me an email](mailto:mail@meetakhi.cc)
