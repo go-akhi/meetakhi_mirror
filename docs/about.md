@@ -42,7 +42,7 @@ Technical Architect, Developer, and AI/ML Engineer Intern at a healthcare compan
   - Exposed multiple websites securely via Cloudflare Tunnel from homeserver  
   - Deployed and maintain **Nextcloud** instance with Tailscale + Caddy sidecar  
   - Operate **[Plane](https://plane.meetakhi.cc/)** (project management app) for collaborative workflows  
-  - Host and manage **[Gitea server](https://tea.meetakhi.cc/) with runners** for CI/CD pipelines  
+  - Host and manage **[Gitea server](https://tea.meetakhi.cc/)** with runners for CI/CD pipelines  
 
 - **MkDocs Blog & Portfolio**  
   Personal site(this very website, served to the internet from my homeserver) showcasing technical deep dives and creative experiments  
@@ -54,5 +54,5 @@ Technical Architect, Developer, and AI/ML Engineer Intern at a healthcare compan
 
 ## Contact
 - Gitea: [akhi](https://tea.meetakhi.cc/akhi)  
-- LinkedIn: [yourprofile](https://www.linkedin.com/in/palakhileshsingh)  
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/palakhileshsingh)  
 - Email: [Send me an email](mailto:mail@meetakhi.cc)
