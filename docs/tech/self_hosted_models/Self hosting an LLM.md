@@ -76,16 +76,6 @@ The LLM should now be running on your machine and listening on port 11434 from a
 
 My homeserver is a pretty old machine without a GPU and only 4 GB RAM and a 2 core CPU, but it is still enough to run ```gemma:2b``` so that is what I will do in the next step, you can look at [Ollama's models page](https://ollama.com/search) and select the model you want to run.
 
-## Quick demo
-
-You can give prompts to the model from anywhere by sending a post request to the ```/api/generate``` endpoint exposed by Ollama. I will show a quick demo using curl from my PC, sending requests to my homeserver with curl. 
-
-![alt text](image.png)
-
-This also works from the localhost as well, see below: 
-
-![alt text](image-1.png)
-
 ## ⚠️ Security Considerations
 
 > Exposing your machine to unrestricted access as shown above is not recommended as it comes with serious security risks. Be sure to set your firewall in a way that only your devices are allowed to connect to your model. I recommend reading [this](https://www.configserverfirewall.com/ufw-ubuntu-firewall/ufw-allow-port/) for more detail. Properly setting up your firewall and then setting manual IP addresses on your router for your devices will get you most of the way there, but will work only as long as you are connected to your router, i.e. the same subnet. You can use services like [Tailscale](https://tailscale.com/) for accessing your models from anywhere. 
@@ -108,6 +98,16 @@ Or, you can do this with just one command
 ```bash
 docker exec -it ollama ollama pull gemma:2b
 ```
+## Quick demo
+
+You can give prompts to the model from anywhere by sending a post request to the ```/api/generate``` endpoint exposed by Ollama. I will show a quick demo using curl from my PC, sending requests to my homeserver with curl. 
+
+![alt text](image.png)
+
+This also works from the localhost as well, see below: 
+
+![alt text](image-1.png)
+
 
 # Things to keep in mind
 
