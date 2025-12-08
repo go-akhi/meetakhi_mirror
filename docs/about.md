@@ -6,10 +6,10 @@ Technical Architect, Developer, and AI/ML Engineer Intern at a healthcare compan
 ---
 
 ## Skills
-- **Infrastructure & Security**: System administration, VPN/firewall design, credential isolation
+- **Infrastructure & Security**: System administration, VPN setup (Wireguard), Coudflare Tunnel
 - **Data & Observability**: ETL pipelines, TIG stack (Telegraf, InfluxDB, Grafana), dashboard design
-- **Development**: Python, Flask, modular architecture, OAuth2 provider design
-- **Creative & Legal**: Copyright licensing frameworks, bilingual platform design
+- **Development**: Python, Flask, modular architecture
+- **Creative & Others**: Bilingual platform design, mountain biking, badminton
 
 ---
 
