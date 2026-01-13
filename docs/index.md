@@ -5,5 +5,5 @@ I design platforms, automate workflows, and think critically about the systems w
 - ### [Tech](tech/tech_index.md)
 - ### [Books](books/books_index.md)
 - ### [Personal Projects](projects/projects_index.md)
-- ### [Ideologies](ideas/ideas_index.md)
+- ### [Essays](essays/essays_index.md)
 - ### [Culture](misc/culture_index.md)
